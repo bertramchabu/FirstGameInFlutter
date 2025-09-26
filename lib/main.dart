@@ -1,8 +1,16 @@
+import 'package:first_game_in_flutter/screens/splash_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_layout_grid/flutter_layout_grid.dart';
 
 void main() {
-  runApp(const ResponsiveLayoutApp());
+  runApp(MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(home: SplashScreen());
+  }
 }
 
 class ResponsiveLayoutApp extends StatelessWidget {
